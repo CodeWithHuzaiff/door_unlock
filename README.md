@@ -60,3 +60,49 @@ This project is a secure door locking system using an Arduino, keypad, servo mot
 ---
 
 ## 🔑 Default Password
+1234
+
+ How to Run
+	1.	Open code in Arduino IDE
+	2.	Connect Arduino to your computer
+	3.	Select:
+	•	Board: Arduino Uno
+	•	Correct Port
+	4.	Upload the code
+	5.	Enter password using keypad
+
+⸻
+
+🔊 Alerts & Security
+	•	❌ Wrong password → 2 short beeps
+	•	🚨 3 wrong attempts → Lock mode activated
+	•	🔔 Alarm runs for 30 seconds
+	•	🔓 System resets automatically
+
+⸻
+
+🐢 Smooth Door Movement
+
+The servo opens and closes slowly for realistic motion:
+delay(15); // increase for slower movement
+
+
+⸻
+
+💡 Future Improvements
+	•	Add LCD display for feedback
+	•	Use fingerprint sensor instead of keypad
+	•	Add mobile app control (Bluetooth/WiFi)
+	•	Store password in EEPROM
+
+⸻
+
+👨‍💻 Author
+
+Mohd Huzaif
+
+⸻
+
+⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
