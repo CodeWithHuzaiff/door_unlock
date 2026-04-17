@@ -60,7 +60,7 @@ This project is a secure door locking system using an Arduino, keypad, servo mot
 ---
 
 ## 🔑 Default Password
-1234
+567
 
  How to Run
 	1.	Open code in Arduino IDE
